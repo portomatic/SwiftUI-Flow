@@ -24,7 +24,7 @@ concurrency:
 jobs:
   coverage:
     name: Codecov
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 15
     permissions:
       contents: read
