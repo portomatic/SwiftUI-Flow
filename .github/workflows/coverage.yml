@@ -24,7 +24,7 @@ concurrency:
 jobs:
   coverage:
     name: Codecov
-    runs-on: macos-26
+    runs-on: "t5host-655d256964fdca16609b-0"
     timeout-minutes: 15
     permissions:
       contents: read
